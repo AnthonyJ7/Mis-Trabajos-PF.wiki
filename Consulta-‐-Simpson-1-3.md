@@ -1,4 +1,4 @@
-**Método Simpson 1/3**
+# **Método Simpson 1/3**
 
 **Definición:**
 
@@ -12,7 +12,7 @@ La fórmula básica de la regla compuesta de Simpson 1/3 para la aproximación d
 
 El **método de Simpson 1/3** es más preciso que la regla del trapecio para funciones que pueden aproximarse razonablemente bien con polinomios cuadráticos. Sin embargo, para funciones más complicadas o con curvas irregulares, se pueden utilizar otros métodos de integración numérica más precisos y adaptativos.
 
-**Utilidades:**
+# **Utilidades:**
 
 El **método de Simpson 1/3** es comúnmente utilizado para aproximar el valor de integrales definidas en cálculos numéricos y análisis numérico. Este método es útil en una variedad de campos donde se necesitan aproximaciones de integrales de funciones que no se pueden resolver de forma analítica. Aquí tienes algunos ejemplos de casos donde se puede implementar el método de Simpson 1/3:
 
@@ -24,7 +24,7 @@ Modelado y simulación: En muchas áreas de modelado y simulación, como en cien
 
 Investigación científica: En campos como la química, la biología y otras ciencias naturales, el método de Simpson 1/3 se puede aplicar en cálculos de propiedades físicas y químicas, así como en análisis de datos y modelos matemáticos.
 
-El método implementado en Scala 3 quedaría de la siguiente forma:
+# Propuesta de solución Scala:
 
 ```@main
 def main(): Unit = {
@@ -65,4 +65,5 @@ def main(): Unit = {
 
 }
 ```
+
 El bloque de código creado nos devuelve un valor aproximado a una función a integrar de un rango "a" hasta "b"
