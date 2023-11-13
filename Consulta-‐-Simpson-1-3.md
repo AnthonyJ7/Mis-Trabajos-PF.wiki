@@ -8,6 +8,8 @@ La fórmula básica de la regla compuesta de Simpson 1/3 para la aproximación d
 
 \int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}
 
+\[ \int_{a}^{b} f(x) \, dx \approx \frac{b - a}{6} \left[ f(a) + 4f\left(\frac{a + b}{2}\right) + f(b) \right] \]
+
 El **método de Simpson 1/3** es más preciso que la regla del trapecio para funciones que pueden aproximarse razonablemente bien con polinomios cuadráticos. Sin embargo, para funciones más complicadas o con curvas irregulares, se pueden utilizar otros métodos de integración numérica más precisos y adaptativos.
 
 **Utilidades:**
