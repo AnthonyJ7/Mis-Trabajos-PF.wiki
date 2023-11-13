@@ -6,7 +6,7 @@ El **método de Simpson 1/3** es una técnica de integración numérica que se u
 
 La fórmula básica de la regla compuesta de Simpson 1/3 para la aproximación de una integral es la siguiente:
 
-![image](https://github.com/AnthonyJ7/Mis-Trabajos-PF/assets/116179052/555a80c7-219d-4656-aa1d-6f847267af5b)
+\int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}
 
 El **método de Simpson 1/3** es más preciso que la regla del trapecio para funciones que pueden aproximarse razonablemente bien con polinomios cuadráticos. Sin embargo, para funciones más complicadas o con curvas irregulares, se pueden utilizar otros métodos de integración numérica más precisos y adaptativos.
 
