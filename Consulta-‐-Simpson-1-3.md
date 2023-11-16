@@ -26,7 +26,8 @@ Investigación científica: En campos como la química, la biología y otras cie
 
 # Propuesta de solución Scala:
 
-```@main
+```scala 
+@main
 def main(): Unit = {
 
   // Descripción:
